@@ -1,0 +1,15 @@
+Contains Duplicate
+
+To check whether an array has duplicate values, consider three main approaches, each with time/space trade-offs:
+
+1. Brute force (O(n²) time, O(1) space):
+   Compare every element against all others with nested loops.
+   Easy to implement but quadratic, so it scales poorly for large inputs.
+
+2. Sort + scan (O(n log n) time due to sorting, O(1) or O(n) space):
+   Sort the array, then walk it once to see if any element matches its neighbor.
+   Faster than brute force, but you pay the sorting cost and may need extra space depending on the sort implementation.
+
+3. Hash set (O(n) average time, O(n) space):
+   Insert each value into a set; if a value is already present, a duplicate exists.
+   Typically the fastest in practice, trading speed for additional memory.
